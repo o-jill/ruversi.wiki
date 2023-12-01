@@ -1,6 +1,6 @@
-after [#117](https://github.com/o-jill/ruversi/issues/117) is fixed, this table will be correct infomation...
+after [#117](https://github.com/o-jill/ruversi/issues/117) is fixed, this table will be correct information...
 
-|duel level| # of rfens | # of games |
+|duel level| # of RFENs | # of games |
 |:---:|----:|----:|
 | 1|     1|     2|
 | 2|     4|     8|
