@@ -1,3 +1,5 @@
+after #117 is fixed, this table will be correct infomation...
+
 |duel level| # of rfens | # of games |
 |:---:|----:|----:|
 | 1|     1|     2|
